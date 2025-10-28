@@ -1,0 +1,68 @@
+body{
+    background-image: url(img/WOLPAR.webp);
+}
+
+div{
+width: 500px;
+ padding: 20px;
+  background-color:#f5f5f5;
+   border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+     margin: 20px auto;
+      text-align: center;
+}
+
+h1{
+    color: aliceblue;
+    text-align: center;
+  }
+
+  h2{
+    color: blue;
+    text-align: center;
+    font-size: 75px;
+  }
+
+  p , strong{
+    font-size: larger;
+  }
+
+  h3{
+     font-size: 20px;
+  }
+
+  #h1mp{
+     color: rgb(0, 17, 255);
+    text-align: center;
+    font-size: 72px;
+    
+  }
+
+  button{
+    background-color: #25D366;
+     color: white;
+      padding: 10px 20px;
+       border: none;
+        border-radius: 5px;
+         font-size: 50px;
+          cursor: pointer;
+          }
+
+          h5{
+            color: gold;
+            font-size: xx-large;
+            text-align: center;
+          }
+
+          h1,h2,h5,div,label,input,select,button,strong,#h1mp {
+      opacity: -1;
+      transform: translateX(100%);
+      animation: slideFromRight 1s forwards;
+    }
+
+    @keyframes slideFromRight {
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }

@@ -1,0 +1,62 @@
+body{
+    background-image:url(img/WOLPAR.webp) ;
+}
+
+h1{
+    color: aliceblue;
+    text-align: center;
+}
+
+div{
+  width: 300px;
+  padding: 20px;
+  background-color: #222;
+  color: white;
+  border-radius: 15px; /* حواف ممسوحة */
+  box-shadow: 0 0 20px rgba(0, 123, 255, 0.6); /* تأثير إضاءة */
+  text-align: center;
+  margin: 50px auto;
+}
+
+h2{
+  color: gold;
+  text-align: center;
+}
+
+input{
+  text-align:center;
+  color: aqua;
+}
+
+label{
+  text-align: left;
+  float: left;
+}
+
+button{
+float: center;
+}
+
+h1,h2,h5,div,label,input,select,button {
+      opacity: -1;
+      transform: translateX(100%);
+      animation: slideFromRight 1s forwards;
+    }
+
+    @keyframes slideFromRight {
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 100px;
+    }
+
+    h5{
+      color: gold;
+      text-align: center;
+    }
